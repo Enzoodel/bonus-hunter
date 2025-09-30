@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+:root, body { background: #0b0e12; color: #e5e7eb; }
+.card { @apply rounded-2xl border border-zinc-800 bg-[#0f1319] p-4 shadow-sm; }
+input, select, textarea { @apply border rounded-lg px-3 py-2 text-sm; background:#0f1115; border-color:#334155; color:#e5e7eb; }
+thead { @apply text-zinc-200; }
+small.help { @apply text-[11px] text-zinc-400; }
